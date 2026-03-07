@@ -2,8 +2,6 @@
 -- PostgreSQL database dump
 --
 
-\restrict j0VA0zvg2gpLo7tePjz8WNPKYaZz9YTdnkdflj2zeomCYSL0xTJGD9U9CikhvqC
-
 -- Dumped from database version 18.2
 -- Dumped by pg_dump version 18.2
 
@@ -476,5 +474,4 @@ ALTER TABLE ONLY public.rentals
 -- PostgreSQL database dump complete
 --
 
-\unrestrict j0VA0zvg2gpLo7tePjz8WNPKYaZz9YTdnkdflj2zeomCYSL0xTJGD9U9CikhvqC
 
